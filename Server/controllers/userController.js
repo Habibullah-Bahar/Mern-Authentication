@@ -152,6 +152,8 @@ export const logout = catchAsyncError(async (req, res, next) => {
     .cookie("authToken", "", {
       expires: new Date(Date.now()),
       httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
     })
     .json({
       success: true,

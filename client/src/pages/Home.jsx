@@ -33,7 +33,7 @@ const projects = [
     description:
       "A full authentication system with email OTP verification, login, logout and password reset using JWT cookies.",
     tech: ["React", "Node.js", "MongoDB", "Tailwind"],
-    link: "https://github.com/Habibullah-Bahar",
+    link: "https://github.com/Habibullah-Bahar/Mern-Authentication",
   },
   {
     title: "FOODY MERN Restaurant",
