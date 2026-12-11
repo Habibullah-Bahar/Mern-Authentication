@@ -24,7 +24,14 @@ app.use("/api/v1/user", userRouter);
 
 // http://localhost:3000/api/v1/user/register
 
-connection();
+app.use(async (req, res, next) => {
+  try {
+    await connection();
+    next();
+  } catch (err) {
+    next(err);
+  }
+});
 
 app.use(errorMiddleware);
 
