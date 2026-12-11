@@ -27,4 +27,5 @@ app.use("/api/v1/user", userRouter);
 connection();
 
 app.use(errorMiddleware);
- 
+
+export default app;
