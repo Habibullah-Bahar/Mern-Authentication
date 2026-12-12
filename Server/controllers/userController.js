@@ -35,7 +35,7 @@ export const register = catchAsyncError(async (req, res, next) => {
     return next(
       new ErrorHandler(
         "You have exceeded the maximum number of attempts (3). Please try again after 1 hour.",
-        400,
+        400, 
       ),
     );
   }
