@@ -11,7 +11,7 @@ const profile = {
   email: "bahar.dev2025@gmail.com",
   phone: "01703321082",
   github: "https://github.com/Habibullah-Bahar",
-  linkedin: "https://www.linkedin.com/feed/foryou/",
+  linkedin: "https://www.linkedin.com/in/habibullah-bahar-a3531b415/",
 };
 
 const skills = [
